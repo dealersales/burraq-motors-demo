@@ -13,6 +13,21 @@
     });
   }
 
+  /* ---------- open / closed, computed not frozen ---------- */
+  var state = document.getElementById('openstate');
+  var dot = document.getElementById('dot');
+  if (state) {
+    var now = new Date();
+    var day = now.getDay();                                          // 0 Sun .. 6 Sat
+    var mins = now.getHours() * 60 + now.getMinutes();
+    if (day >= 1 && day <= 6 && mins >= 540 && mins < 1080) {          // Mon-Sat 9-6
+      state.textContent = 'Open now';
+    } else {
+      state.textContent = 'Closed';
+      if (dot) dot.style.background = '#8a8a8a';
+    }
+  }
+
   /* ---------- cookie consent, then analytics ---------- */
   var KEY = 'burraq-consent';
 
