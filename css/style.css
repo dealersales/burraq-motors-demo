@@ -214,7 +214,7 @@ button{font:inherit;cursor:pointer}
 .post .more{margin-top:auto;padding-top:12px;font-size:12.5px;font-weight:700;color:var(--red)}
 
 /* ---------- faq ---------- */
-.faq{border-top:1px solid var(--line-soft);max-width:860px}
+.faq{border-top:1px solid var(--line-soft);max-width:none}
 .faq details{border-bottom:1px solid var(--line-soft)}
 .faq summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;position:relative;
   font-weight:700;font-size:15.5px}
