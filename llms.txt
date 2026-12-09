@@ -1,0 +1,25 @@
+# Burraq Motors
+
+> Japanese import and hybrid specialists with two showrooms in Greater Manchester:
+> Ashton-under-Lyne (OL7 0DA) and Bury (BL9 5BP). Every car HPI checked, prepared in our
+> own workshop, 3 month warranty included, finance available from 12.9% APR
+> representative. Open Monday to Saturday 9am-6pm.
+
+## Stock
+- [All cars for sale](https://dealersales.github.io/burraq-motors/cars.html): 58 cars, £5,200 to £24,300
+- [Cars at Ashton-under-Lyne](https://dealersales.github.io/burraq-motors/used-cars-ashton-under-lyne.html): 39 cars
+- [Cars at Bury](https://dealersales.github.io/burraq-motors/used-cars-bury.html): 19 cars
+
+## Showrooms
+- Ashton-under-Lyne: Unit 27, Manchester Road, Ashton-under-Lyne OL7 0DA. 07462 187617
+- Bury: Unit 3, Fern Street, Bury BL9 5BP. 07477 665230
+
+## Company
+- Burraq Traders Ltd, trading as Burraq Motors. Company number 14917732.
+  Authorised and regulated by the Financial Conduct Authority, FRN 1044050.
+  Credit broker, not a lender.
+
+## Guides
+- [What to check before you buy an imported car](https://dealersales.github.io/burraq-motors/journal/what-to-check-before-buying-an-imported-car.html)
+- [How to read a Japanese auction sheet](https://dealersales.github.io/burraq-motors/journal/how-to-read-a-japanese-auction-sheet.html)
+- [What a hybrid import costs to run](https://dealersales.github.io/burraq-motors/journal/hybrid-import-running-costs.html)

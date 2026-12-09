@@ -1,0 +1,5 @@
+# Preview build — not the live site.
+User-agent: *
+Disallow: /
+
+Sitemap: https://dealersales.github.io/burraq-motors/sitemap.xml
