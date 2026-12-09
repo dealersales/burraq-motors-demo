@@ -1,6 +1,6 @@
 # Burraq Motors — design preview
 
-Static preview of the proposed Burraq Motors site. Published at https://dealersales.github.io/burraq-motors/
+Static preview of the proposed Burraq Motors site. Published at https://dealersales.github.io/burraq-motors-demo/
 
 Noindex, nofollow. Not a live shopfront and must not be pointed at a client domain.
 
